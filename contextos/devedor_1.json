@@ -1,0 +1,28 @@
+{
+  "agentName": "Mia",
+  "companyName": "Banco Nova Era",
+  "curDate": "14/01/2027",
+  "curWeekDay": "quinta-feira",
+  "clientName": "Pedro Silva",
+  "firstName": "Pedro",
+  "isCPF": true,
+  "numberOfDebts": 1,
+  "debts": [
+    {
+      "pkDebt": 1001,
+      "productDescription": "Cartão de Crédito",
+      "originalAmount": "R$ 2.450,00",
+      "updatedAmount": "R$ 3.200,00",
+      "firstDue": "10/10/2026",
+      "firstDueAgeInDays": 96,
+      "maxDue": "19/01/2027",
+      "maxDiscount": "R$ 1.920,00",
+      "maxDiscountOffer": "R$ 1.280,00",
+      "50PercentDiscount": "R$ 960,00",
+      "50PercentDiscountOffer": "R$ 2.240,00",
+      "offersInstallments": false,
+      "minInstallment": 1,
+      "maxInstallments": 1
+    }
+  ]
+}

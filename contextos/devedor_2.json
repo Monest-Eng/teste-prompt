@@ -1,0 +1,44 @@
+{
+  "agentName": "Mia",
+  "companyName": "Banco Nova Era",
+  "curDate": "14/01/2027",
+  "curWeekDay": "quinta-feira",
+  "clientName": "Mariana Costa",
+  "firstName": "Mariana",
+  "isCPF": true,
+  "numberOfDebts": 2,
+  "debts": [
+    {
+      "pkDebt": 2001,
+      "productDescription": "Cartão de Crédito",
+      "originalAmount": "R$ 1.400,00",
+      "updatedAmount": "R$ 1.850,00",
+      "firstDue": "05/11/2026",
+      "firstDueAgeInDays": 70,
+      "maxDue": "19/01/2027",
+      "maxDiscount": "R$ 1.110,00",
+      "maxDiscountOffer": "R$ 740,00",
+      "50PercentDiscount": "R$ 555,00",
+      "50PercentDiscountOffer": "R$ 1.295,00",
+      "offersInstallments": false,
+      "minInstallment": 1,
+      "maxInstallments": 1
+    },
+    {
+      "pkDebt": 2002,
+      "productDescription": "Empréstimo Pessoal",
+      "originalAmount": "R$ 5.000,00",
+      "updatedAmount": "R$ 6.400,00",
+      "firstDue": "20/08/2026",
+      "firstDueAgeInDays": 147,
+      "maxDue": "19/01/2027",
+      "maxDiscount": null,
+      "maxDiscountOffer": "R$ 6.400,00",
+      "50PercentDiscount": null,
+      "50PercentDiscountOffer": "R$ 6.400,00",
+      "offersInstallments": true,
+      "minInstallment": 2,
+      "maxInstallments": 12
+    }
+  ]
+}
