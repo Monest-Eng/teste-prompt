@@ -64,7 +64,7 @@ Os dados, os helpers e as tools são o ponto de partida, não um limite. Se a su
 
 1. Faça um fork deste repositório e coloque nele as suas entregas.
 2. Grave um vídeo de até 10 minutos, com uma ferramenta de gravação de tela (Loom ou outra de sua preferência), explicando como você resolveu o desafio: a lógica do fluxo, como montou os templates e por que tomou cada decisão. Não precisa ler o que está escrito no repositório: queremos ouvir o seu raciocínio. Para fechar o vídeo, responda: como você ajustaria o fluxo se, depois do lançamento, 30% dos clientes abandonassem a conversa na identificação?
-3. Responda ao e-mail em que você recebeu o teste com o link do fork e o link do vídeo, com o assunto **Teste Prompt Engineer - Monest**. Confira se o vídeo pode ser aberto por quem tiver o link.
+3. Anexe o link do fork e o link do vídeo na plataforma da inHire. Confira se os dois podem ser abertos por quem tiver o link.
 
 ---
 
